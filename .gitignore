@@ -1,0 +1,22 @@
+# Build output
+.build/
+build/
+.swiftpm/
+*.xcodeproj/
+
+# Local research notes. Never commit them.
+research/
+
+# Downloaded firmware files: the tool fetches them from Sony's server, so they are never redistributed.
+*.sfw
+*.sfp
+
+.DS_Store
+*.log
+
+# Python bytecode
+__pycache__/
+*.pyc
+
+# Claude Code worktrees and local settings
+.claude/
